@@ -18,6 +18,8 @@ The application provides a **Streamlit** control-room interface that replays 6-c
 - `fall_model_np.npz` — Pre-trained 40-tree Random Forest model arrays (`n_trees = 40`, `threshold = 0.75`).
 - `demo_windows.npz` — Recorded 6-channel sample windows (`x` shape `(10, 256, 6)`, `y` shape `(10,)`).
 - `requirements.txt` — Runtime Python dependencies for the Streamlit app (`streamlit`, `numpy`).
+- `RiderGuard idea document.pdf` — 3-page hackathon idea submission document covering problem, solution, evaluation results, limitations, and next steps.
+- `RiderGuard pitch deck.pptx` — 10-slide presentation deck for **RiderGuard**.
 
 ## How It Works
 
