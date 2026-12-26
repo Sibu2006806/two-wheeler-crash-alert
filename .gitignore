@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Duplicate local download
+demo_windows (1).npz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
