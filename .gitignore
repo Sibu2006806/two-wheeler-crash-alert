@@ -10,7 +10,8 @@ env/
 # Streamlit
 .streamlit/secrets.toml
 
-# Duplicate local download
+# Local archives & duplicate downloads
+*.zip
 demo_windows (1).npz
 
 # OS / Editor
